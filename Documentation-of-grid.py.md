@@ -1,4 +1,4 @@
-## This page will be about the functions in grid.py which likely may be used externally:
+**This page will be about the functions in grid.py which likely may be used externally:**
 
 ### legal_movement(self, yx_position, demo_mode)
 **Parameters:**
