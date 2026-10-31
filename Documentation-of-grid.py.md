@@ -43,7 +43,7 @@ None
 **About:**
 Replaces a tile in a given position with the tile provided. Meant for perhaps when the player destroys / creates walls or interacts with items.
 
-## def calc_distance(self, position1, position2)
+### def calc_distance(self, position1, position2)
 **Parameters:**
 position1 -> A tuple of row, column coordinates
 position2 -> Another tuple of row, column coordinates
@@ -54,7 +54,7 @@ A float of the Euclidean distance between 2 points
 **About:**
 Calculates Euclidean distance between 2 points, meant for perhaps enemy AI to find the shortest path to move towards the player in the general direction. However it will not be as easy as that as wall may be in the way which increases distance required
 
-## generate_final_grid(self)
+### generate_final_grid(self)
 **Parameters:**
 None
 
@@ -64,7 +64,7 @@ None
 **About:**
 Core function of this file; to generate the final grid after terrain generation, stored in the grid attributes tiles. May need to adjust this to make use of SQLite3 to store multiple grids once multiple grids are to be created and stored when there are new levels and you can go up and down a level
 
-## display(self)
+### display(self)
 **Parameters:**
 None
 
